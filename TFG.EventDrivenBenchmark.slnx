@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TFG.EventDrivenBenchmark.Core/TFG.EventDrivenBenchmark.Core.csproj" />
+    <Project Path="src/TFG.EventDrivenBenchmark.MediatR/TFG.EventDrivenBenchmark.MediatR.csproj" />
+    <Project Path="src/TFG.EventDrivenBenchmark.Outbox/TFG.EventDrivenBenchmark.Outbox.csproj" />
+    <Project Path="src/TFG.EventDrivenBenchmark.RabbitMQ/TFG.EventDrivenBenchmark.RabbitMQ.csproj" />
+    <Project Path="src/TFG.EventDrivenBenchmark.Redis/TFG.EventDrivenBenchmark.Redis.csproj" />
+  </Folder>
+</Solution>

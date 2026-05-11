@@ -1,0 +1,25 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4.2-management-alpine
+    container_name: tfg-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  redis:
+    image: redis:8.4-alpine
+    container_name: tfg-redis
+    ports:
+      - "6379:6379"
+
+  postgres:
+    image: postgres:18.3-alpine
+    container_name: tfg-postgres
+    environment:
+      POSTGRES_USER: tfg
+      POSTGRES_PASSWORD: tfg
+      POSTGRES_DB: eventdriven
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./init-db.sql:/docker-entrypoint-initdb.d/init-db.sql:ro
