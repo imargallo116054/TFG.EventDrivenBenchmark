@@ -210,3 +210,7 @@ architecture,events_published,events_received,delivery_rate_percent
 ## ✍️ Autoría
 
 Trabajo de Fin de Grado — Ingeniería en Tecnologías de Telecomunicación (rama Telemática), Universidad Pública de Navarra (UPNA).
+
+## 📄 Licencia
+
+Distribuido bajo licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
